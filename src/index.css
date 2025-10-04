@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;        
+  background-image: url("https://i.pinimg.com/originals/db/6e/8d/db6e8dc2c34c11c097e702105564c2f1.gif");
+  background-repeat: no-repeat;
+  background-size: cover;  
+  background-position: center;
+}
